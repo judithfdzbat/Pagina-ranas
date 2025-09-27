@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: url('img/background.png') repeat;
+  background-size: cover;
+  color: #f0e6c8;
+  text-align: center;
+}
+
+
+.hero {
+  background: url('img/hero.png') no-repeat center top;
+  background-size: contain;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3em;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.hero-content h2 {
+  font-size: 2em;
+  margin: 20px 0 10px;
+}
+
+.hero-content .subtitle {
+  font-size: 1.2em;
+}
+
+/* Cakes */
+.cake-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.cake-card {
+  width: 200px;
+  height: 240px;              
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 2px solid #c6b792;
+  border-radius: 15px;
+}
+
+.cake-card img {
+  max-width: 220px;
+  max-height: 220px;
+  object-fit: contain;        
+  flex-grow: 1;               
+}
+
+.cake-card p {
+  margin: 8px 0 0;
+  font-size: 1em;
+}
+
+
+.cake-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #e0d2a4;
+}
+
+
+
+
+/* Botones */
+button {
+  background: transparent;
+  color: #f0e6c8;
+  border: 2px solid #c6b792;
+  padding: 8px 16px;
+  margin: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1em;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #5c443c;
+  transform: scale(1.1);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Footer */
+.footer-nav {
+  margin: 40px 0;
+}
+
+.footer-nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #f0e6c8;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #e0d2a4;
+}
